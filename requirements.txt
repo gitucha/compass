@@ -3,6 +3,11 @@ certifi==2025.8.3
 cloudinary==1.44.1
 dj-database-url==3.0.1
 Django==5.2.6
+<<<<<<< HEAD
+=======
+gunicorn==23.0.0
+packaging==25.0
+>>>>>>> 72d105156fd089441aa055c3130c3e7aaed6ed89
 psycopg2==2.9.10
 python-decouple==3.8
 six==1.17.0
